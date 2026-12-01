@@ -6,7 +6,7 @@
 - **Time zone** : No problem
 - **Occupations** : Breaking my pc, pirating and making cheats for games on occasion
 - **Special talent** : Professional idiot 
-- **Currently doing** : Getting fucked by math
+- **Currently doing** : Studying
 ---
 
 ### Things I larp about
@@ -22,6 +22,6 @@
   <img src="https://img.shields.io/github/last-commit/enzzzh/enzzzh?color=000000&style=for-the-badge" />
 </p>
 
-#### I am not too much online on gh and gitlab cuz I self hosted my own git server :P
+#### I am not too much online on gh and gitlab cuz I self hosted my own git server 
 
 <b>Anti microslop git server</b>
