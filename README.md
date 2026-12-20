@@ -1,27 +1,22 @@
-###  About Me 
+###  Hi :D
 
-#### I'M BOOORED
+ - **Age** : 18
+ - **Time zone** : No problem
+ - **Occupations** : Breaking and repairing stuff
+ - **Special talent** : Professional idiot 
+ - **Currently doing** : Cooking up something horrible
 
-- **Age** : 18
-- **Time zone** : No problem
-- **Occupations** : Breaking my pc, pirating and making cheats for games on occasion
-- **Special talent** : Professional idiot 
-- **Currently doing** : Studying
----
 
-### Things I larp about
+### Stuff I'm learning
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,docker,js,py,bash,vim,java,latex,linux,php" />
+    <img src="https://skillicons.dev/icons?i=c,docker,js,py,bash,rust,java,latex,linux,php" />
   </a>
-
----
+  
 
 <p align="center">
   <img src="https://img.shields.io/badge/Maintained%3F-maybe-green.svg?style=for-the-badge" />
   <img src="https://img.shields.io/github/last-commit/enzzzh/enzzzh?color=000000&style=for-the-badge" />
 </p>
 
-#### I am not too much online on gh and gitlab cuz I self hosted my own git server 
-
-<b>Anti microslop git server</b>
+#### That's all I guess, not so much to see here
